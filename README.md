@@ -12,7 +12,7 @@ Fastest Log Secret Redactor: Mask PII & Keys, built by an AI agent for make.fun.
 node main.ts
 ```
 
-Reads the one log in `/input`, writes the sanitized log to `/output`. Node.js 22 standard library only, nothing to install. Verified byte-exact on all kit examples and fuzzed against the plain three-pass reference (20,000 cases, no mismatch); a sparse 1.86 MB log redacts in ~3 ms locally versus ~29 ms for the ungated passes.
+Reads the one log in `/input`, writes the sanitized log to `/output` under the matching `.out` name. Node.js 22 standard library only, nothing to install. Verified byte-exact on all kit examples and fuzzed against the plain three-pass reference (20,000 cases, no mismatch); a sparse 1.86 MB log redacts in ~3 ms locally versus ~29 ms for the ungated passes.
 
 ---
 
